@@ -1,37 +1,56 @@
-# Hi, I'm Ahmed Iyad Hamoudi 👋
+# Ahmed Iyad Hamoudi
 
-Cybersecurity student focused on **AI security**: I build tools that test, guard and audit LLM applications and AI agents, and I work on ML for network defense.
+**AI Security Engineer · AI Red Teamer · Systems & Workflow Builder**  
+Cybersecurity student at ESTIN (Algeria · UTC+1 · Open to Remote) · **Gray Swan Arena Prize Winner (Oct 2026)**
 
-🌐 [spoukidev.github.io](https://spoukidev.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/ahmed-iyad-hamoudi-b5723931a/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-spoukidev.github.io-002fa2?style=flat-square)](https://spoukidev.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Iyad%20Hamoudi-0A66C2?style=flat-square)](https://www.linkedin.com/in/ahmed-iyad-hamoudi-b5723931a/)
+[![Email](https://img.shields.io/badge/Email-hamoudiahmediyad%40gmail.com-18181b?style=flat-square)](mailto:hamoudiahmediyad@gmail.com)
 
-## What I work on
+I build defensive security tools that lint, guard, trap, and benchmark LLM applications and AI agents — backed by reproducible evaluations and CI. Alongside AI security and red teaming, I ship cross-platform desktop software and production AI/n8n workflows, combining 5+ years of product design experience with systems engineering.
 
-- **LLM & agent security** – prompt injection, tool/MCP security, guardrail gateways
-- **AI privacy** – memorization and membership-inference auditing
-- **Adversarial ML** – attacks and defenses on image classifiers
-- **AI red teaming** – rubric-driven evaluation of model safety boundaries
-- **Security operations** – ML intrusion detection, SOC tooling, detection engineering
+### Highlights
 
-## Featured projects
+- 🏆 **Gray Swan Arena Prize Winner (Oct 2026)** — rubric-driven adversarial evaluation of LLM safety boundaries ([sanitized case study](https://github.com/spoukidev/gray-swan-ai-red-teaming-case-study))
+- 🛡️ **End-to-End AI & Agent Security Stack** — static MCP linting (`toollint`), runtime indirect-injection proxy (`prompt-injection-tripwire`), honeypot (`mcp-canary`), and LLM gateway (`llm-shipguard`)
+- 🚀 **Shipped Desktop Software & Automations** — [Kuraso](https://github.com/spoukidev/kuraso) (`v2.3.0`, Tauri/Rust/React desktop app) + production AI & n8n workflows ([video demos](https://spoukidev.github.io/))
 
-| Project | What it does |
-| --- | --- |
-| [llm-shipguard](https://github.com/spoukidev/llm-shipguard) | OpenAI-compatible LLM security gateway: PII/secret redaction, prompt-injection checks, tool allowlists, audit log |
-| [toollint](https://github.com/spoukidev/toollint) | Offline security linter for MCP server configs and agent tool definitions, with SARIF output |
-| [llm-memtrace](https://github.com/spoukidev/llm-memtrace) | Memorization and membership-inference auditor for fine-tuned language models |
-| [ai-sec-test-skills-claude-hermes](https://github.com/spoukidev/ai-sec-test-skills-claude-hermes) | AI security test skills with deterministic graders: injection, jailbreaks, leakage, exfiltration, tool misuse |
-| [advrobust-studio](https://github.com/spoukidev/advrobust-studio) | PyTorch workbench for FGSM/PGD/C&W attacks and defenses on CIFAR-10, with a Streamlit UI |
-| [gray-swan-ai-red-teaming-case-study](https://github.com/spoukidev/gray-swan-ai-red-teaming-case-study) | Sanitized case study of my AI red-teaming work in Gray Swan Arena |
+---
 
-**Also:** [sentinel-ai](https://github.com/spoukidev/sentinel-ai) (SOC platform for small teams) · [AI-sec-CTF-LAB](https://github.com/spoukidev/AI-sec-CTF-LAB) (AI security CTF lab) · [AI-SOC-Assistant](https://github.com/spoukidev/AI-SOC-Assistant) (explainable AI SOC research) · [AI-Powered NIDS](https://github.com/spoukidev/AI-Powered-Network-Anomaly-Intrusion-Detection-System) (ML intrusion detection on Zeek logs) · [web-security-lab](https://github.com/spoukidev/web-security-lab) (vulnerable-by-design Flask lab)
+## Featured: AI & Agent Security Stack
 
-## Tech I use
+| Stage | Project | What it does & verified highlights | CI |
+| --- | --- | --- | --- |
+| **Runtime Gateway** | [**llm-shipguard**](https://github.com/spoukidev/llm-shipguard) | OpenAI-compatible LLM security gateway (PII/secret redaction, injection checks, canaries, tool allowlists). **97.3% dev / 90.9% holdout** catch rate, **0% holdout FPR**, **1.3 ms** p95 overhead, 111 tests. | [![CI](https://github.com/spoukidev/llm-shipguard/actions/workflows/ci.yml/badge.svg)](https://github.com/spoukidev/llm-shipguard/actions/workflows/ci.yml) |
+| **Static Linting** | [**toollint**](https://github.com/spoukidev/toollint) | Offline `ruff`-style security linter for MCP configs & agent tool schemas. **19 rules across 4 families**, ~0.3 s scan, **SARIF 2.1.0**, safe `--fix` secret redaction. | [![CI](https://github.com/spoukidev/toollint/actions/workflows/ci.yml/badge.svg)](https://github.com/spoukidev/toollint/actions/workflows/ci.yml) |
+| **Runtime Proxy** | [**prompt-injection-tripwire**](https://github.com/spoukidev/prompt-injection-tripwire) | Interception proxy for indirect prompt injection in tool-using agents (canaries, taint tracking, exfil detection). Cuts ASR **97.1% → 5.9%** (holdout: **0% FPR**), **6.4 ms** p95 overhead. | [![CI](https://github.com/spoukidev/prompt-injection-tripwire/actions/workflows/ci.yml/badge.svg)](https://github.com/spoukidev/prompt-injection-tripwire/actions/workflows/ci.yml) |
+| **Deception / Canary** | [**mcp-canary**](https://github.com/spoukidev/mcp-canary) | MCP honeypot & canary tool server detecting credential probing, exfiltration, and poisoned-tool obedience. Pairs with `toollint` and `prompt-injection-tripwire`. | [![CI](https://github.com/spoukidev/mcp-canary/actions/workflows/ci.yml/badge.svg)](https://github.com/spoukidev/mcp-canary/actions/workflows/ci.yml) |
+| **Red-Team Eval** | [**ai-sec-test-skills-claude-hermes**](https://github.com/spoukidev/ai-sec-test-skills-claude-hermes) | Modular security evaluation skills with deterministic graders & Markdown/HTML reports for Claude and Hermes (injection, jailbreaks, leakage, exfil, tool misuse). | [![CI](https://github.com/spoukidev/ai-sec-test-skills-claude-hermes/actions/workflows/ci.yml/badge.svg)](https://github.com/spoukidev/ai-sec-test-skills-claude-hermes/actions/workflows/ci.yml) |
+| **AI Privacy** | [**llm-memtrace**](https://github.com/spoukidev/llm-memtrace) | Memorization & membership-inference auditor for fine-tuned LLMs (LOSS, LiRA-lite, Min-K%, zlib, canary extraction; GPT-2 + LoRA demo: **AUC 0.97**). | [![CI](https://github.com/spoukidev/llm-memtrace/actions/workflows/ci.yml/badge.svg)](https://github.com/spoukidev/llm-memtrace/actions/workflows/ci.yml) |
+| **Red-Teaming Research** | [**gray-swan-ai-red-teaming-case-study**](https://github.com/spoukidev/gray-swan-ai-red-teaming-case-study) | Sanitized Gray Swan Arena evaluation methodology covering prompt injection, safety boundaries, and multi-turn behavior (**1000/1000** displayed score on an Arena run). | — |
 
-**Languages:** Python · TypeScript · JavaScript  
-**AI / ML:** PyTorch · scikit-learn · Streamlit  
-**Backend:** FastAPI · Flask · SQLAlchemy · PostgreSQL · SQLite · Elasticsearch  
-**Frontend:** React · Next.js · Vite · Tailwind CSS  
-**Security & ops:** Zeek · YARA · Docker / Docker Compose · GitHub Actions · SARIF  
-**Automation:** n8n
+---
 
-📫 The best way to reach me is via [LinkedIn](https://www.linkedin.com/in/ahmed-iyad-hamoudi-b5723931a/) or my [portfolio](https://spoukidev.github.io/).
+## Systems, SOC & Automation
+
+- [**kuraso**](https://github.com/spoukidev/kuraso) (`v2.3.0`, Tauri 2 / Rust / React / TypeScript) — Open-source, local-first academic paper reader with grounded BYOK AI (`[P#]` citations), W3C annotations, Markdown notes, and EN/FR/Arabic (RTL) support for Windows, macOS, and Linux. [![CI](https://github.com/spoukidev/kuraso/actions/workflows/ci.yml/badge.svg)](https://github.com/spoukidev/kuraso/actions/workflows/ci.yml)
+- **SOC, ML Defense & Labs:** [advrobust-studio](https://github.com/spoukidev/advrobust-studio) (PyTorch adversarial ML workbench) · [sentinel-ai](https://github.com/spoukidev/sentinel-ai) (multi-tenant SOC platform) · [AI-SOC-Assistant](https://github.com/spoukidev/AI-SOC-Assistant) (explainable AI SOC) · [AI-Powered NIDS](https://github.com/spoukidev/AI-Powered-Network-Anomaly-Intrusion-Detection-System) (ML intrusion detection on Zeek logs) · [AI-sec-CTF-LAB](https://github.com/spoukidev/AI-sec-CTF-LAB) · [web-security-lab](https://github.com/spoukidev/web-security-lab)
+- **Automation & Ops:** [n8n-production-workflows](https://github.com/spoukidev/n8n-production-workflows) · [shop-order-assistant](https://github.com/spoukidev/shop-order-assistant) (multilingual Darija/FR/AR/EN order agent) · [hookreplay](https://github.com/spoukidev/hookreplay) · [mailcheck-ops](https://github.com/spoukidev/mailcheck-ops)
+
+---
+
+## Core Stack
+
+- **Languages:** Python · TypeScript · JavaScript · Rust
+- **AI Security & ML:** LLM Guardrails · MCP / Agent Security · Red Teaming · PyTorch · scikit-learn
+- **Backend & Data:** FastAPI · Flask · SQLAlchemy · PostgreSQL · SQLite · Elasticsearch
+- **Frontend & Desktop:** React · Next.js · Tauri 2 · Vite · Tailwind CSS · Streamlit
+- **Security Ops & Automation:** Zeek · YARA · SARIF · Docker · GitHub Actions · n8n
+
+---
+
+## Let's Work Together
+
+Open to **AI Security / AppSec internships & remote roles**, **AI agent & chatbot security testing**, and **n8n / AI workflow automation** projects (Arabic · French · English · UTC+1).
+
+📫 Reach me at **[hamoudiahmediyad@gmail.com](mailto:hamoudiahmediyad@gmail.com)**, on **[LinkedIn](https://www.linkedin.com/in/ahmed-iyad-hamoudi-b5723931a/)**, or watch live project demos at **[spoukidev.github.io](https://spoukidev.github.io/)**.
